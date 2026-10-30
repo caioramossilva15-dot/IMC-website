@@ -19,7 +19,7 @@
                     <a class="nav-list-item selecionada" href="#">Início</a>
                 </li>
                 <li>
-                    <a class="nav-list-item" href="#">Produtos</a>
+                    <a class="nav-list-item" href="produtos.html">Produtos</a>
                 </li>
                 <li>
                     <a class="nav-list-item" href="#">Sobre nós</a>
@@ -61,8 +61,9 @@
             </div>
             <hr>
             <ul class="hamburguer-list">
+              <li class="hamburguer-list-item"><a href="#">Início</a></li>
                 <li class="hamburguer-list-item">
-                    <a href="#">Produtos</a>
+                    <a href="produtos.html">Produtos</a>
                     <!-- <div class="hamburguer-dropdown">
                         <span><i class="fa-solid fa-rotate-left"></i>  Ir para a página inicial</span>
                     </div> -->
@@ -94,6 +95,133 @@
             </div>
             <button class="search-exit" onclick="fecharPesquisa()">Fechar</button>
         </nav>
+
+  <div class="produtos-section">
+
+    <!-- Cabeçalho da Seção -->
+    <div class="header-top">
+      <span class="badge-tag">Linhas de produtos</span>
+      <div class="header-content">
+        <div class="header-text">
+          <h2>Nossos produtos em destaque</h2>
+          <p>Eficiência comprovada para cada tipo de necessidade de limpeza.</p>
+        </div>
+        <a href="#" class="btn-ver-todos">
+          <span>Ver todos os produtos</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Grid com 8 Cards -->
+    <div class="cards-grid">
+      <!-- Card 1 -->
+      <div class="card-item">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Alcalino Concentrado">
+        <div class="card-info">
+          <h3 class="card-title">Alcalino Concentrado Colau</h3>
+          <p class="card-desc">Alta performance na remoção de graxas e óleos pesados.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card-item">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Detergente Pós-obra">
+        <div class="card-info">
+          <h3 class="card-title">Detergente Pós-obra Colau</h3>
+          <p class="card-desc">Desenvolvido para incrustações e sujeiras pós-construção.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card-item">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Clorado Concentrado">
+        <div class="card-info">
+          <h3 class="card-title">Clorado Concentrado Colau</h3>
+          <p class="card-desc">Eficaz na desinfecção e remoção de limo e mofo.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card-item">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Desinfetante Bactericida">
+        <div class="card-info">
+          <h3 class="card-title">Desinfetante Bactericida Colau</h3>
+          <p class="card-desc">Ação germicida para higienização profissional contínua.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 5 (Scroll Reveal) -->
+      <div class="card-item reveal-card">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Sabão Líquido">
+        <div class="card-info">
+          <h3 class="card-title">Sabão Líquido Neutro Colau</h3>
+          <p class="card-desc">Limpeza diária e suave para superfícies laváveis.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 6 (Scroll Reveal) -->
+      <div class="card-item reveal-card">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Limpador Multiuso">
+        <div class="card-info">
+          <h3 class="card-title">Limpador Multiuso Colau</h3>
+          <p class="card-desc">Secagem rápida e eficiência para a manutenção diária.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 7 (Scroll Reveal) -->
+      <div class="card-item reveal-card">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Desengraxante">
+        <div class="card-info">
+          <h3 class="card-title">Desengraxante Industrial</h3>
+          <p class="card-desc">Fórmula concentrada para uso pesado e automotivo.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 8 (Scroll Reveal) -->
+      <div class="card-item reveal-card">
+        <img class="card-img" src="caminho-da-imagem.jpg" alt="Cera Resina">
+        <div class="card-info">
+          <h3 class="card-title">Cera Resina Acrílica Colau</h3>
+          <p class="card-desc">Proteção e brilho duradouro para pisos comerciais.</p>
+          <a href="#" class="card-btn">
+            <span>Ver detalhes</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
         <!-- <section class="breadcrumb">
             <a href="#">Início</a> <div>></div> <div>Produtos</div>
         </section>

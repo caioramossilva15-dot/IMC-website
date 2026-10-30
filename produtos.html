@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="resources/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="resources/img/Iguaçu logo.png" id="logo"></a>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li>
+                    <a class="nav-list-item" href="index.html">Início</a>
+                </li>
+                <li>
+                    <a class="nav-list-item selecionada" href="#">Produtos</a>
+                </li>
+                <li>
+                    <a class="nav-list-item" href="#">Sobre nós</a>
+                </li>
+                <li>
+                    <a class="nav-list-item" href="#">Contato</a>
+                </li>
+                <span class="indicador"></span>
+            </ul>
+        </nav>
+
+        <nav class="nav-search">
+            <input type="search" class="search-input search-produto" placeholder="Buscar produto...">
+            <button class="search-button"><i class="fas fa-search"></i></button>
+            <button class="search-button-hidden"><i class="fas fa-search"></i></button>
+        </nav>
+        
+        <button class="contact">
+            <i class="fa-regular fa-comment"></i>
+            <div>Fale conosco</div>
+        </button>
+
+        <input id="toggle1" type="checkbox" />
+            <label class="hamburguer-icon" for="toggle1">
+                <div class="hamburguer">
+                    <div class="top"></div>
+                    <div class="meat"></div>
+                    <div class="bottom"></div>
+                </div>
+            </label>
+
+        <nav class="hamburguer-menu">
+            <div class="top-info">
+                <span class="menu-icon">Menu</span>
+                <button class="menu-exit">
+                    <div class="left"></div>
+                    <div class="right"></div>
+                </button>
+            </div>
+            <hr>
+            <ul class="hamburguer-list">
+                <li class="hamburguer-list-item"><a href="index.html">Início</a></li>
+                <li class="hamburguer-list-item">
+                    <a href="produtos.html">Produtos</a>
+                    <!-- <div class="hamburguer-dropdown">
+                        <span><i class="fa-solid fa-rotate-left"></i>  Ir para a página inicial</span>
+                    </div> -->
+                </li>
+                <li class="hamburguer-list-item"><a href="#">Sobre nós</a></li>
+                <li class="hamburguer-list-item"><a href="#">Contato</a></li>
+            </ul>
+            <div class="bottom-info">
+            <hr>
+            <small class="obs">Iguassu Master Clean - Área mobile</small>
+            </div>
+        </nav>
+        <div class="blur-bg" onclick="fecharPesquisa()"></div>
+    </header>
+
+    <main>
+        <nav class="search">
+            <div class="search-border">
+                <div class="search-mobile">
+                    <input type="search" class="search-input mobile-input search-produto" placeholder="Buscar produto..."/>
+                    <button class="search-button mobile-button"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+            <div class="search-recently">
+                <p>ÚLTIMAS BUSCAS</p>
+                <div class="searched-item"><div>R</div><p>Alvejantes</p></div>
+                <div class="searched-item"><div>R</div><p>Produtos para limpeza de banheiros</p></div>
+                <div class="searched-item"><div>R</div><p>Ácido hipoclorídrico</p></div> 
+            </div>
+            <button class="search-exit" onclick="fecharPesquisa()">Fechar</button>
+        </nav>
+
+        <section class="breadcrumb">
+            <a href="index.html">Início</a> <div>></div> <div class="current-page">Produtos</div>
+        </section>
+
+        <section class="hero">
+            <div class="hero-top">
+                <h1>Catálogo de Produtos</h1>
+                <div class="hero-container">
+                    <input type="checkbox" id="toggle2"/>
+                    <div class="hero-label">
+                        <p>Ordenar por:</p>
+                        <button class="hero-dropdown selecionada alphabetic-order" value="asc">
+                            A - Z
+                        </button>
+                        <button class="hero-dropdown alphabetic-order" value="desc">
+                            Z - A
+                        </button>
+                    </div>
+                    <div class="hero-label">
+                        <p>Carregar:</p>
+                        <button class="hero-dropdown selecionada number-of-cards" value="25">
+                            <p>25</p>
+                        </button>
+                        <button class="hero-dropdown number-of-cards" value="50">
+                            <p>50</p>
+                        </button>
+                        <button class="hero-dropdown number-of-cards" value="100">
+                            <p>100</p>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="hero-search">
+                Buscar por:
+                <button class="hero-button">Exemplo 1</button>
+                <button class="hero-button">Exemplo 2</button>
+                <button class="hero-button">Exemplo 3</button>
+                <button class="hero-button">Exemplo 4</button>
+            </div>
+        </section>
+
+        <section class="catalogo">
+            <section class="filtros">
+                <h5>Filtros</h5>
+                <hr>
+                <h5>Categorias</h5>
+                <label class="filtro desinfetantes first" for="toggle-desinfetantes">
+                    <input type="radio" name="categoria" class="toggle-filter" value="desinfetantes" id="toggle-desinfetantes">
+                    <div class="categorias">
+                        <div class="categoria">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Desinfetantes</p>
+                        <i class="fa-solid fa-spray-can"></i>
+                    </div>
+                </label>
+                <label class="filtro higiene" for="toggle-higiene">
+                    <input type="radio" name="categoria" class="toggle-filter" value="higiene" id="toggle-higiene">
+                    <div class="categorias">
+                        <div class="categoria">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Higiene</p>
+                        <i class="fa-solid fa-soap"></i>
+                    </div>
+                </label>
+                <label class="filtro limpeza" for="toggle-limpeza">
+                    <input type="radio" name="categoria" class="toggle-filter" value="limpeza" id="toggle-limpeza">
+                    <div class="categorias">
+                        <div class="categoria">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Limpeza Geral</p>
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                </label>
+                <label class="filtro esponjas" for="toggle-esponjas">
+                    <input type="radio" name="categoria" class="toggle-filter" value="esponjas" id="toggle-esponjas">
+                    <div class="categorias">
+                        <div class="categoria">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Esponjas</p>
+                        <i class="fa-solid fa-sponge"></i>
+                    </div>
+                </label>
+                <label class="filtro todos">
+                    <input type="radio" name="categoria" class="toggle-filter" value="todos" checked>
+                    <div class="categorias">
+                        <div class="categoria">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Todos</p>
+                    </div>
+                </label>
+                <hr>
+                <h5>Marca</h5>
+                <label class="marcas first" for="toggle-marca">
+                    <input type="radio" name="marca" class="toggle-filter" value="marca" id="toggle-marca">
+                    <div>
+                        <p>Marca 1</p>
+                        <i class="fa-solid fa-sponge"></i>
+                    </div>
+                </label>
+            </section>
+            <section class="produtos">
+                <div class="card" data-categoria="desinfetantes">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Desinfetante</a>
+                        <p>Desinfetante para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="higiene">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Sabonete Líquido</a>
+                        <p>Sabonete para higiene das mãos.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="limpeza">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Detergente</a>
+                        <p>Detergente para limpeza de superfícies.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+                <div class="card" data-categoria="esponjas">
+                    <div class="card-img">
+                        <img src="">
+                    </div>
+                    <div class="produto-desc">
+                        <a href="#">Esponja Multiuso</a>
+                        <p>Esponja para limpeza geral.</p>
+                        <button class="card-button">Adquira já</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+
+<footer class="footer-onda">
+  <div class="footer-bloco">
+    <h3>SOBRE NOS</h3>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+  </div>
+
+  <div class="footer-bloco">
+    <h3>CONTATO</h3>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+  </div>
+
+  <div class="footer-bloco">
+    <h3>nao sei o que</h3>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+  </div>
+
+  <div class="footer-bloco">
+    <h3>nao sei o que</h3>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+  </div>
+
+  <div class="footer-bloco">
+    <h3>nao sei o que</h3>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+    <p>Texto aqui</p>
+  </div>
+</footer>
+    <script src="resources/js/script.js"></script>
+</body>
+</html>
