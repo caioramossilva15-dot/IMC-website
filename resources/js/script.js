@@ -110,6 +110,7 @@ const pesquisaPc = document.querySelector("#search-pc");
 const paginaProdutos = window.location.pathname.includes("produtos.html");
 const parametros = new URLSearchParams(window.location.search);
 const pesquisaInicial = parametros.get("busca");
+const categoriaInicial = parametros.get("categoria");
 
 function atualizarPaginacao(totalPaginas) {
     if (!paginacao) return;
@@ -610,6 +611,51 @@ async function iniciarCatalogo() {
 
         buscarProduto(campoDeBusca[0]);
     }
+
+    // Link de categoria do footer (ex.: produtos.html?categoria=lavanderia) já abre com o filtro marcado
+    if (paginaProdutos && categoriaInicial && !pesquisaInicial) {
+        const filtroInicial = Array.from(filtros).find(filtro => filtro.value === categoriaInicial);
+
+        if (filtroInicial) {
+            filtroInicial.checked = true;
+            filtroInicial.dispatchEvent(new Event("change"));
+        }
+    }
+
+    criarBotaoVoltarTopo();
+}
+
+// Seta para voltar ao começo, aparece quando a pessoa chega ao fim da lista de produtos
+function criarBotaoVoltarTopo() {
+    if (!paginaProdutos || !produtos) return;
+
+    const botao = document.createElement("button");
+    botao.className = "voltar-topo";
+    botao.setAttribute("aria-label", "Voltar ao topo");
+    botao.innerHTML = `<i class="fa-solid fa-arrow-up"></i>`;
+    document.body.appendChild(botao);
+
+    botao.addEventListener("click", () => {
+        const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: 0, behavior: reduzirMovimento ? "auto" : "smooth" });
+    });
+
+    let agendado = false;
+
+    function atualizarBotao() {
+        agendado = false;
+        const fimDosProdutos = produtos.getBoundingClientRect().bottom;
+        botao.classList.toggle("visivel", window.scrollY > 300 && fimDosProdutos < window.innerHeight + 80);
+    }
+
+    window.addEventListener("scroll", () => {
+        if (!agendado) {
+            agendado = true;
+            requestAnimationFrame(atualizarBotao);
+        }
+    }, { passive: true });
+
+    atualizarBotao();
 }
 
 iniciarCatalogo();

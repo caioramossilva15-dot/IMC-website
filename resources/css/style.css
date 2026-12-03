@@ -1840,12 +1840,12 @@ main {
   width: 100%;
   margin-top: 0px;
   max-width: 325px;
-  height: 150px;
 }
 
 .footer-master .mapa iframe {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: 150px;
   border: 5px;
   border-radius: 10px;
 }
@@ -1870,7 +1870,10 @@ main {
   .footer-master .mapa {
     flex: 1 1 100%;
     max-width: 100%;
-    height: 220px;
+  }
+
+  .footer-master .mapa iframe {
+    height: 200px;
   }
 }
 
@@ -1888,6 +1891,17 @@ main {
 
   .footer-master .footer-bloco a {
     padding: 4px 0;
+  }
+
+  /* No celular o mapa fica mais estreito e centralizado, longe das bordas */
+  .footer-master .mapa {
+    flex: 0 1 auto;
+    width: 86%;
+    margin: 0 auto 8px;
+  }
+
+  .footer-master .mapa iframe {
+    height: 170px;
   }
 }
 
@@ -2040,5 +2054,50 @@ main {
   .ambiente-mancha,
   .ambiente-particula {
     animation: none;
+  }
+}
+
+/*-------------------------- VOLTAR AO TOPO (página de produtos) --------------------------*/
+.voltar-topo {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--azul-main);
+  color: var(--branco-master);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 76, 245, .25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity .3s ease, transform .3s ease, visibility .3s, background-color .3s ease;
+}
+
+.voltar-topo.visivel {
+  opacity: .85;
+  visibility: visible;
+  transform: none;
+}
+
+.voltar-topo:hover {
+  opacity: 1;
+  background-color: var(--azul-escuro);
+}
+
+@media (max-width: 600px) {
+  .voltar-topo {
+    right: 16px;
+    bottom: 16px;
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
   }
 }
