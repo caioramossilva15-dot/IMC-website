@@ -9,7 +9,7 @@
 </head>
 <body>
     <header>
-        <div class="logo">
+        <div class="logo">  
             <img src="resources/img/Iguaçu logo.png" id="logo">
         </div>
 
@@ -21,26 +21,21 @@
                 <li>
                     <a class="nav-list-item" href="produtos.html">Produtos</a>
                 </li>
-                <li>
-                    <a class="nav-list-item" href="#">Sobre nós</a>
-                </li>
-                <li>
-                    <a class="nav-list-item" href="#">Contato</a>
-                </li>
                 <span class="indicador"></span>
             </ul>
         </nav>
 
         <nav class="nav-search">
-            <input class="search-input" placeholder="Buscar produto...">
+            <input type="search" id="search-pc" class="search-input search-produto" placeholder="Buscar produto..." list="recent-searches">
+            <datalist id="recent-searches"></datalist>
             <button class="search-button"><i class="fas fa-search"></i></button>
             <button class="search-button-hidden"><i class="fas fa-search"></i></button>
         </nav>
         
-        <button class="contact">
+        <a href="https://wa.me/554599811626" class="contact">
             <i class="fa-regular fa-comment"></i>
             <div>Fale conosco</div>
-        </button>
+        </a>
 
         <input id="toggle1" type="checkbox" />
             <label class="hamburguer-icon" for="toggle1">
@@ -64,37 +59,135 @@
               <li class="hamburguer-list-item"><a href="#">Início</a></li>
                 <li class="hamburguer-list-item">
                     <a href="produtos.html">Produtos</a>
-                    <!-- <div class="hamburguer-dropdown">
-                        <span><i class="fa-solid fa-rotate-left"></i>  Ir para a página inicial</span>
-                    </div> -->
                 </li>
-                <li class="hamburguer-list-item"><a href="#">Sobre nós</a></li>
-                <li class="hamburguer-list-item"><a href="#">Contato</a></li>
             </ul>
             <div class="bottom-info">
             <hr>
             <small class="obs">Iguassu Master Clean - Área mobile</small>
             </div>
         </nav>
-        <div class="blur-bg" onclick="fecharPesquisa()"></div>
+        <div class="blur-bg"></div>
     </header>
 
     <main>
         <nav class="search">
             <div class="search-border">
                 <div class="search-mobile">
-                    <input class="search-input mobile-input" placeholder="Buscar produto..."/>
+                    <input type="search" class="search-input mobile-input search-produto" placeholder="Buscar produto..."/>
                     <button class="search-button mobile-button"><i class="fas fa-search"></i></button>
                 </div>
             </div>
             <div class="search-recently">
                 <p>ÚLTIMAS BUSCAS</p>
-                <div class="searched-item"><div>R</div><p>Alvejantes</p></div>
-                <div class="searched-item"><div>R</div><p>Produtos para limpeza de banheiros</p></div>
-                <div class="searched-item"><div>R</div><p>Ácido hipoclorídrico</p></div> 
             </div>
-            <button class="search-exit" onclick="fecharPesquisa()">Fechar</button>
         </nav>
+
+        <section class="vitrine" aria-roledescription="carrossel" aria-label="Produtos em destaque">
+          <div class="vitrine-viewport">
+            <ul class="vitrine-track">
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="1 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Cozinha e utensílios</span>
+                    <h2 class="vitrine-nome">Cielo</h2>
+                    <p class="vitrine-desc">Detergente neutro concentrado para pré-lavagem e lavagem de louças, utensílios e superfícies em geral.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=cielo">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/cielo.png" alt="Cielo">
+                  </div>
+                </li>
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="2 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Lavanderia</span>
+                    <h2 class="vitrine-nome">Supercol</h2>
+                    <p class="vitrine-desc">Detergente em pó completo para lavagem de roupas em geral.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=supercol">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/supercol.png" alt="Supercol" loading="lazy">
+                  </div>
+                </li>
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="3 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Higiene pessoal e clínica</span>
+                    <h2 class="vitrine-nome">Desin Max</h2>
+                    <p class="vitrine-desc">Desinfetante hospitalar de nível intermediário, desenvolvido para desinfecção de áreas críticas e semicríticas, artigos não críticos, superfícies fixas, artigos de inaloterapia e limpeza geral.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=desin%20max">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/desin-max.png" alt="Desin Max" loading="lazy">
+                  </div>
+                </li>
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="4 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Cozinha e utensílios</span>
+                    <h2 class="vitrine-nome">Detercol Grill</h2>
+                    <p class="vitrine-desc">Detergente líquido alcalino para limpeza de fornos, coifas, exaustores, chapas de cozinhas e outras superfícies.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=detercol%20grill">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/detercol-grill.png" alt="Detercol Grill" loading="lazy">
+                  </div>
+                </li>
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="5 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Limpeza Geral</span>
+                    <h2 class="vitrine-nome">Sky Blue</h2>
+                    <p class="vitrine-desc">Desinfetante com ação efetiva e perfumada sobre odores desagradáveis.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=sky%20blue">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/sky-blue.png" alt="Sky Blue" loading="lazy">
+                  </div>
+                </li>
+                <li class="vitrine-slide" aria-roledescription="slide" aria-label="6 de 6">
+                  <div class="vitrine-texto">
+                    <span class="vitrine-categoria">Higiene pessoal e clínica</span>
+                    <h2 class="vitrine-nome">Foam Col</h2>
+                    <p class="vitrine-desc">Sabonete neutro, altamente balanceado, com efeito de espuma.</p>
+                    <a class="vitrine-link" href="produtos.html?busca=foam%20col">Ver no catálogo <i class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                  <div class="vitrine-foto">
+                    <img src="resources/img/produtos/foam-col.png" alt="Foam Col" loading="lazy">
+                  </div>
+                </li>
+            </ul>
+          </div>
+
+          <div class="vitrine-controles">
+            <div class="vitrine-thumbs">
+              <button class="vitrine-thumb ativo" aria-label="Ver Cielo">
+                <img src="resources/img/produtos/cielo.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+              <button class="vitrine-thumb" aria-label="Ver Supercol">
+                <img src="resources/img/produtos/supercol.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+              <button class="vitrine-thumb" aria-label="Ver Desin Max">
+                <img src="resources/img/produtos/desin-max.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+              <button class="vitrine-thumb" aria-label="Ver Detercol Grill">
+                <img src="resources/img/produtos/detercol-grill.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+              <button class="vitrine-thumb" aria-label="Ver Sky Blue">
+                <img src="resources/img/produtos/sky-blue.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+              <button class="vitrine-thumb" aria-label="Ver Foam Col">
+                <img src="resources/img/produtos/foam-col.png" alt="">
+                <span class="vitrine-progresso"></span>
+              </button>
+            </div>
+            <div class="vitrine-setas">
+              <span class="vitrine-contador"><strong>01</strong> / 06</span>
+              <button class="vitrine-seta anterior" aria-label="Produto anterior"><i class="fa-solid fa-arrow-left"></i></button>
+              <button class="vitrine-seta proximo" aria-label="Próximo produto"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </section>
 
   <div class="produtos-section">
 
@@ -106,190 +199,120 @@
           <h2>Nossos produtos em destaque</h2>
           <p>Eficiência comprovada para cada tipo de necessidade de limpeza.</p>
         </div>
-        <a href="#" class="btn-ver-todos">
+        <a href="produtos.html" class="btn-ver-todos">
           <span>Ver todos os produtos</span>
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </a>
       </div>
     </div>
 
-    <!-- Grid com 8 Cards -->
+    <!-- Mesmo card da página de produtos -->
     <div class="cards-grid">
-      <!-- Card 1 -->
-      <div class="card-item">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Alcalino Concentrado">
-        <div class="card-info">
-          <h3 class="card-title">Alcalino Concentrado Colau</h3>
-          <p class="card-desc">Alta performance na remoção de graxas e óleos pesados.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card" data-categoria="limpeza">
+        <div class="card-img"><img src="resources/img/produtos/action.png" alt="Action"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=action">Action</a>
+          <p>Limpador universal para limpeza de vidros, cristal, aço inox e superfícies lisas.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Action.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 2 -->
-      <div class="card-item">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Detergente Pós-obra">
-        <div class="card-info">
-          <h3 class="card-title">Detergente Pós-obra Colau</h3>
-          <p class="card-desc">Desenvolvido para incrustações e sujeiras pós-construção.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card" data-categoria="higiene">
+        <div class="card-img"><img src="resources/img/produtos/spray-col.png" alt="Álcool Spray"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=álcool%20spray">Álcool Spray</a>
+          <p>Produto em spray indicado para assepsia de mãos e braços, adequado para estabelecimentos comerciais, industriais e hospitalares.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20%C3%81lcool%20Spray.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 3 -->
-      <div class="card-item">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Clorado Concentrado">
-        <div class="card-info">
-          <h3 class="card-title">Clorado Concentrado Colau</h3>
-          <p class="card-desc">Eficaz na desinfecção e remoção de limo e mofo.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card" data-categoria="cozinha">
+        <div class="card-img"><img src="resources/img/produtos/detercol-n.png" alt="Detercol N"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=detercol%20n">Detercol N</a>
+          <p>Detergente neutro para pré-lavagem e lavagem de louças, utensílios e superfícies em geral.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Detercol%20N.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 4 -->
-      <div class="card-item">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Desinfetante Bactericida">
-        <div class="card-info">
-          <h3 class="card-title">Desinfetante Bactericida Colau</h3>
-          <p class="card-desc">Ação germicida para higienização profissional contínua.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card" data-categoria="lavanderia">
+        <div class="card-img"><img src="resources/img/produtos/amacol.png" alt="Amacol"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=amacol">Amacol</a>
+          <p>Amaciante catiônico perfumado para roupas em geral.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Amacol.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 5 (Scroll Reveal) -->
-      <div class="card-item reveal-card">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Sabão Líquido">
-        <div class="card-info">
-          <h3 class="card-title">Sabão Líquido Neutro Colau</h3>
-          <p class="card-desc">Limpeza diária e suave para superfícies laváveis.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card reveal-card" data-categoria="higiene">
+        <div class="card-img"><img src="resources/img/produtos/brisa-ed.png" alt="Brisa ED"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=brisa%20ed">Brisa ED</a>
+          <p>Sabonete viscoso perolado, com excelente poder de limpeza e leve fragrância de erva-doce.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Brisa%20ED.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 6 (Scroll Reveal) -->
-      <div class="card-item reveal-card">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Limpador Multiuso">
-        <div class="card-info">
-          <h3 class="card-title">Limpador Multiuso Colau</h3>
-          <p class="card-desc">Secagem rápida e eficiência para a manutenção diária.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card reveal-card" data-categoria="lavanderia">
+        <div class="card-img"><img src="resources/img/produtos/lv1-plus.png" alt="LV1 Plus"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=lv1%20plus">LV1 Plus</a>
+          <p>Detergente alcalino completo para lavagem e pré-lavagem de roupas em geral.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20LV1%20Plus.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 7 (Scroll Reveal) -->
-      <div class="card-item reveal-card">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Desengraxante">
-        <div class="card-info">
-          <h3 class="card-title">Desengraxante Industrial</h3>
-          <p class="card-desc">Fórmula concentrada para uso pesado e automotivo.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card reveal-card" data-categoria="cozinha">
+        <div class="card-img"><img src="resources/img/produtos/detercol-am.png" alt="Detercol AM"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=detercol%20am">Detercol AM</a>
+          <p>Detergente multiuso desengordurante concentrado para limpeza de superfícies em geral.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Detercol%20AM.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
-
-      <!-- Card 8 (Scroll Reveal) -->
-      <div class="card-item reveal-card">
-        <img class="card-img" src="caminho-da-imagem.jpg" alt="Cera Resina">
-        <div class="card-info">
-          <h3 class="card-title">Cera Resina Acrílica Colau</h3>
-          <p class="card-desc">Proteção e brilho duradouro para pisos comerciais.</p>
-          <a href="#" class="card-btn">
-            <span>Ver detalhes</span>
-            <span>&rarr;</span>
-          </a>
+      <div class="card reveal-card" data-categoria="limpeza">
+        <div class="card-img"><img src="resources/img/produtos/oriental.png" alt="Oriental"></div>
+        <div class="produto-desc">
+          <a href="produtos.html?busca=oriental">Oriental</a>
+          <p>Desinfetante e desodorizante de ambientes com ação perfumada, ação antitabaco e antimofo.</p>
+          <a class="card-button" href="https://wa.me/554599811626?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20produto%20Oriental.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener">Adquira já</a>
         </div>
       </div>
     </div>
 
   </div>
-
-        <!-- <section class="breadcrumb">
-            <a href="#">Início</a> <div>></div> <div>Produtos</div>
-        </section>
-
-        <section class="hero">
-           <h1>Catálogo de Produtos</h1>
-           <hr>
-           Buscar por:
-           <button class="filter-button">Exemplo 1</button>
-           <button class="filter-button">Exemplo 2</button>
-           <button class="filter-button">Exemplo 3</button>
-           <button class="filter-button">Exemplo 4</button>
-        </section>
-
-        <section class="categorias">
-            Filtro de Categorias
-        </section>
-
-        <section class="catalogo">
-            Produtos
-        </section> -->
-
     </main>
 
-<footer class="footer-onda">
+<footer class="footer-onda footer-master">
+  <div class="footer-bloco-sobrenos">
+    <h3>SOBRE NÓS</h3>
+     <p>SOLUÇÕES COMPLETAS EM <br> PRODUTOS DE LIMPEZA <br> PARA SUA EMPRESA</p>
+      <a href="https://www.instagram.com/iguassu_master_clean/"><button><i class="fab fa-instagram"></i></button></a>
+      <a href="https://wa.me/554599811626"><button><i class="fab fa-whatsapp"></i></button></a>
+  </div>
+
+  <div class="segunda-onda"></div>
+
   <div class="footer-bloco">
-    <h3>SOBRE NOS</h3>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
+    <h3>NAVEGAÇÃO</h3>
+     <a href="index.html">INÍCIO</a>
+     <a href="produtos.html">PRODUTOS</a>
+     <a href="https://wa.me/554599811626">CONTATO</a>
+  </div>
+
+  <div class="footer-bloco">
+    <h3>CATEGORIAS</h3>
+     <a href="produtos.html">COZINHA/UTENSÍLIOS</a>
+     <a href="produtos.html">HIGIENE PESSOAL/CLÍNICA</a>
+     <a href="produtos.html">LAVANDERIA</a>
+     <a href="produtos.html">LIMPEZA GERAL</a>
+     <a href="produtos.html">TODOS</a>
   </div>
 
   <div class="footer-bloco">
     <h3>CONTATO</h3>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
+     <p><i class="fas fa-phone"></i> (45) 9981-1626</p>
+     <p><i class="fas fa-envelope"></i> iguassumasterclean@gmail.com</p>
+     <p><i class="fas fa-map-marker-alt"></i> Rua Cerro Corá, 210, Foz do Iguaçu - PR, CEP: 85863-012</p>
   </div>
 
-  <div class="footer-bloco">
-    <h3>nao sei o que</h3>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-  </div>
-
-  <div class="footer-bloco">
-    <h3>nao sei o que</h3>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-  </div>
-
-  <div class="footer-bloco">
-    <h3>nao sei o que</h3>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
-    <p>Texto aqui</p>
+  <div class="mapa">
+    <h3>NOSSA LOCALIZAÇÃO</h3>
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.662643327444!2d-54.565458799999995!3d-25.5162953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f690602ae2ad69%3A0xbc2d3f7471d0112f!2sR.%20Itoror%C3%B3%20-%20Foz%20do%20Igua%C3%A7u%2C%20PR!5e0!3m2!1spt-BR!2sbr!4v1793315953155!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
 </footer>
     <script src="resources/js/script.js"></script>

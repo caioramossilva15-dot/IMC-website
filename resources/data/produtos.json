@@ -1,0 +1,240 @@
+[
+    {
+        "id": "1",
+        "nome": "Action",
+        "descricao": "Limpador universal para limpeza de vidros, cristal, aço inox e superfícies lisas.",
+        "imagem": "resources/img/produtos/action.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "2",
+        "nome": "Álcool Spray",
+        "descricao": "Produto em spray indicado para assepsia de mãos e braços, adequado para estabelecimentos comerciais, industriais e hospitalares.",
+        "imagem": "resources/img/produtos/spray-col.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "3",
+        "nome": "Algecol",
+        "descricao": "Alvejante germicida em pó para desinfecção de roupas, com alto poder de remoção de manchas oxidáveis.",
+        "imagem": "resources/img/produtos/algecol.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "4",
+        "nome": "Amacol",
+        "descricao": "Amaciante catiônico perfumado para roupas em geral.",
+        "imagem": "resources/img/produtos/amacol.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "5",
+        "nome": "Apollo Esfoliante",
+        "descricao": "Sabonete líquido com poder desengraxante, sem agredir a pele, com efeito esfoliante.",
+        "imagem": "resources/img/produtos/apollo-esfoliante.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "6",
+        "nome": "Ativo 1",
+        "descricao": "Detergente líquido com pH ácido para pré-lavagem e lavagem, indicado para a remoção de manchas de óleos e gorduras.",
+        "imagem": "resources/img/produtos/ativo-1.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "7",
+        "nome": "Brisa ED",
+        "descricao": "Sabonete viscoso perolado, com excelente poder de limpeza e leve fragrância de erva-doce.",
+        "imagem": "resources/img/produtos/brisa-ed.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "8",
+        "nome": "Brisa TC",
+        "descricao": "Sabonete viscoso perolado, com excelente poder de limpeza e leve fragrância de talco.",
+        "imagem": "resources/img/produtos/brisa-tc.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "9",
+        "nome": "Cielo",
+        "descricao": "Detergente neutro concentrado para pré-lavagem e lavagem de louças, utensílios e superfícies em geral.",
+        "imagem": "resources/img/produtos/cielo.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "10",
+        "nome": "Desin Max",
+        "descricao": "Desinfetante hospitalar de nível intermediário, desenvolvido para desinfecção de áreas críticas e semicríticas, artigos não críticos, superfícies fixas, artigos de inaloterapia e limpeza geral.",
+        "imagem": "resources/img/produtos/desin-max.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "11",
+        "nome": "Detercol AC",
+        "descricao": "Detergente alcalino clorado para limpeza geral.",
+        "imagem": "resources/img/produtos/detercol-ac.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "12",
+        "nome": "Detercol AM",
+        "descricao": "Detergente multiuso desengordurante concentrado para limpeza de superfícies em geral.",
+        "imagem": "resources/img/produtos/detercol-am.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "13",
+        "nome": "Detercol Grill",
+        "descricao": "Detergente líquido alcalino para limpeza de fornos, coifas, exaustores, chapas de cozinhas e outras superfícies.",
+        "imagem": "resources/img/produtos/detercol-grill.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "14",
+        "nome": "Detercol N",
+        "descricao": "Detergente neutro para pré-lavagem e lavagem de louças, utensílios e superfícies em geral.",
+        "imagem": "resources/img/produtos/detercol-n.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "15",
+        "nome": "Detercol Peroxy",
+        "descricao": "Detergente limpador para diversos tipos de superfícies, com alto poder de limpeza e ação auxiliar na eliminação de odores desagradáveis.",
+        "imagem": "resources/img/produtos/detercol-peroxy.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "16",
+        "nome": "Detercol Veg",
+        "descricao": "Sanitizante e desinfetante clorado em pó para hortifrutícolas, equipamentos e áreas de preparação de alimentos.",
+        "imagem": "resources/img/produtos/detercol-veg.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "17",
+        "nome": "Detercol Wash",
+        "descricao": "Detergente alcalino para máquinas de lavar louças.",
+        "imagem": "resources/img/produtos/detercol-wash.png",
+        "valor": "cozinha"
+    },
+    {
+        "id": "18",
+        "nome": "Foam Col",
+        "descricao": "Sabonete neutro, altamente balanceado, com efeito de espuma.",
+        "imagem": "resources/img/produtos/foam-col.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "19",
+        "nome": "LV1 Plus",
+        "descricao": "Detergente alcalino completo para lavagem e pré-lavagem de roupas em geral.",
+        "imagem": "resources/img/produtos/lv1-plus.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "20",
+        "nome": "Oriental",
+        "descricao": "Desinfetante e desodorizante de ambientes com ação perfumada, ação antitabaco e antimofo.",
+        "imagem": "resources/img/produtos/oriental.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "21",
+        "nome": "Oxy 1",
+        "descricao": "Desinfetante e alvejante à base de cloro estabilizado para roupas em geral.",
+        "imagem": "resources/img/produtos/oxy-1.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "22",
+        "nome": "RD 1",
+        "descricao": "Produto destinado à neutralização de resíduos de cloro e alcalinidade no processo de lavagem de roupas.",
+        "imagem": "resources/img/produtos/rd-1.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "23",
+        "nome": "Red",
+        "descricao": "Desinfetante com ação efetiva e perfumada sobre odores desagradáveis.",
+        "imagem": "resources/img/produtos/red.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "24",
+        "nome": "Remocol F",
+        "descricao": "Detergente removedor de ferrugem, indicado para eliminar manchas provenientes de ferrugem.",
+        "imagem": "resources/img/produtos/remocol-f.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "25",
+        "nome": "Sepcol",
+        "descricao": "Sabonete em gel antisséptico à base de Irgasan DP 300, que combina limpeza e desinfecção com suavidade.",
+        "imagem": "resources/img/produtos/sepcol.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "26",
+        "nome": "SH 30",
+        "descricao": "Detergente concentrado multiuso para limpeza de superfícies em geral.",
+        "imagem": "resources/img/produtos/sh-30.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "27",
+        "nome": "Shower Gel",
+        "descricao": "Shampoo da cabeça aos pés, desenvolvido para proporcionar hidratação à pele e aos cabelos, com fragrância agradável.",
+        "imagem": "resources/img/produtos/shower-gel.png",
+        "valor": "higiene"
+    },
+    {
+        "id": "28",
+        "nome": "Sierra",
+        "descricao": "Sapólio em pó micropulverizado com cloro em composto orgânico para uso geral.",
+        "imagem": "resources/img/produtos/sierra.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "29",
+        "nome": "Sky Blue",
+        "descricao": "Desinfetante com ação efetiva e perfumada sobre odores desagradáveis.",
+        "imagem": "resources/img/produtos/sky-blue.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "30",
+        "nome": "Soft 1",
+        "descricao": "Amaciante universal de roupas para lavanderias profissionais.",
+        "imagem": "resources/img/produtos/soft-1.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "31",
+        "nome": "Solumax",
+        "descricao": "Detergente alcalino concentrado para limpeza pesada de superfícies em geral.",
+        "imagem": "resources/img/produtos/solumax.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "32",
+        "nome": "Supercol",
+        "descricao": "Detergente em pó completo para lavagem de roupas em geral.",
+        "imagem": "resources/img/produtos/supercol.png",
+        "valor": "lavanderia"
+    },
+    {
+        "id": "33",
+        "nome": "Superquat",
+        "descricao": "Limpador desinfetante catiônico, neutro, incolor e inodoro, com espuma controlada.",
+        "imagem": "resources/img/produtos/superquat.png",
+        "valor": "limpeza"
+    },
+    {
+        "id": "34",
+        "nome": "TS 1",
+        "descricao": "Detergente completo concentrado para umectação, lavagem e pré-lavagem de roupas, inclusive tecidos finos e delicados.",
+        "imagem": "resources/img/produtos/ts-1.png",
+        "valor": "lavanderia"
+    }
+]
