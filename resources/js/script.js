@@ -804,3 +804,133 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.body.prepend(ambiente);
 })();
+
+// Detalhes do produto: abre ao clicar em qualquer card (página inicial e produtos)
+(function iniciarDetalhes() {
+    const categorias = {
+        cozinha: "Cozinha e utensílios",
+        higiene: "Higiene pessoal e clínica",
+        lavanderia: "Lavanderia",
+        limpeza: "Limpeza Geral"
+    };
+
+    // Produtos usados direto na pele: não levam aviso de luvas nem de diluição
+    const usoNaPele = ["Álcool Spray", "Apollo Esfoliante", "Brisa ED", "Brisa TC", "Foam Col", "Sepcol", "Shower Gel"];
+
+    // Orientações gerais. A diluição e o modo de uso exatos são sempre os do rótulo de cada produto.
+    function orientacoes(nome, descricao) {
+        const texto = normalizarTexto(descricao);
+
+        if (usoNaPele.includes(nome)) {
+            const cuidados = [
+                "Uso externo. Não ingerir.",
+                "Evite contato com os olhos. Se acontecer, lave com bastante água.",
+                "Se a pele ficar irritada, pare de usar e procure orientação médica.",
+                "Mantenha fora do alcance de crianças e animais."
+            ];
+
+            if (nome === "Álcool Spray") cuidados.unshift("Inflamável: mantenha longe de fogo, faíscas e calor.");
+
+            return {
+                aviso: "Atenção: leia o rótulo antes de usar",
+                uso: [
+                    "Leia o rótulo antes de usar.",
+                    "Aplique na pele a quantidade indicada no rótulo.",
+                    "Siga o rótulo para saber se precisa enxaguar."
+                ],
+                cuidados
+            };
+        }
+
+        const cuidados = [
+            "Use luvas e óculos de proteção, em local ventilado.",
+            "Nunca misture com outros produtos: pode soltar gases tóxicos.",
+            "Não ingerir. Evite contato com a pele e os olhos.",
+            "Se atingir a pele ou os olhos, lave com bastante água e procure um médico, levando o rótulo.",
+            "Mantenha na embalagem original, fora do alcance de crianças e animais."
+        ];
+
+        if (/alcalino/.test(texto)) cuidados.unshift("Produto alcalino: pode irritar ou queimar a pele e os olhos.");
+        if (/acido/.test(texto)) cuidados.unshift("Produto ácido: pode irritar ou queimar a pele e os olhos. Nunca misture com cloro.");
+        if (/clor(o|ado)/.test(texto) && !/residuos de cloro/.test(texto)) {
+            cuidados.unshift("Contém cloro: nunca misture com ácidos ou amoníaco. Pode manchar tecidos.");
+        }
+
+        return {
+            aviso: "Perigo: produto químico de uso profissional",
+            uso: [
+                "Leia o rótulo antes de usar.",
+                "Coloque as luvas e os óculos de proteção.",
+                "Use a quantidade e a diluição indicadas no rótulo.",
+                "Aplique somente no uso indicado para o produto e siga o rótulo para enxaguar."
+            ],
+            cuidados
+        };
+    }
+
+    function preencherLista(lista, itens) {
+        lista.replaceChildren(...itens.map(item => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            return li;
+        }));
+    }
+
+    const janela = document.createElement("dialog");
+    janela.className = "detalhe-produto";
+    janela.setAttribute("aria-labelledby", "detalhe-nome");
+    janela.innerHTML = `
+        <button class="detalhe-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+        <div class="detalhe-conteudo">
+            <div class="detalhe-foto"><img alt=""></div>
+            <div class="detalhe-texto">
+                <span class="detalhe-categoria"></span>
+                <h2 id="detalhe-nome"></h2>
+                <p class="detalhe-desc"></p>
+                <h3>Como usar</h3>
+                <ol class="detalhe-uso"></ol>
+                <div class="detalhe-perigo">
+                    <h3><i class="fa-solid fa-triangle-exclamation"></i> <span></span></h3>
+                    <ul></ul>
+                    <p>Em caso de intoxicação, ligue para o Disque-Intoxicação: <a href="tel:08007226001">0800 722 6001</a></p>
+                </div>
+                <a class="detalhe-comprar" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Adquira já</a>
+            </div>
+        </div>
+    `;
+    document.body.appendChild(janela);
+
+    document.addEventListener("click", (evento) => {
+        const card = evento.target.closest(".card");
+
+        // O "Adquira já" do card continua indo direto para o WhatsApp
+        if (!card || evento.target.closest(".card-button")) return;
+
+        evento.preventDefault();
+
+        const nome = card.querySelector(".produto-desc a").textContent;
+        const foto = janela.querySelector("img");
+
+        foto.src = card.querySelector(".card-img img").src;
+        foto.alt = nome;
+        janela.querySelector(".detalhe-categoria").textContent = categorias[card.dataset.categoria] || "";
+        janela.querySelector("h2").textContent = nome;
+        const descricao = card.querySelector(".produto-desc p").textContent;
+        const { aviso, uso, cuidados } = orientacoes(nome, descricao);
+
+        janela.querySelector(".detalhe-desc").textContent = descricao;
+        janela.querySelector(".detalhe-perigo h3 span").textContent = aviso;
+        preencherLista(janela.querySelector(".detalhe-uso"), uso);
+        preencherLista(janela.querySelector(".detalhe-perigo ul"), cuidados);
+        janela.querySelector(".detalhe-comprar").href = linkWhatsApp(nome);
+        janela.showModal();
+        janela.querySelector(".detalhe-conteudo").scrollTop = 0;
+    });
+
+    janela.querySelector(".detalhe-fechar").addEventListener("click", () => janela.close());
+
+    // Clique fora da janela também fecha (o Esc já funciona sozinho)
+    janela.addEventListener("click", (evento) => {
+        if (evento.target === janela) janela.close();
+    });
+})();
